@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image-Galery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="heading"> IMAGE GALLERY</h1>
+    <!-- first make a container for all images -->
+  <div class="Container">
+     <!-- we will add this.src -->
+      <!-- it means the image which is clicked or hovered , so the path of that image -->
+    <img src="Images/n1.jpg" alt="images_1" onclick= "Open_full_image(this.src)" >
+    <img src="Images/n2.jpg" alt="images_2" onclick= "Open_full_image(this.src)">
+    <img src="Images/n3.jpg" alt="images_3" onclick= "Open_full_image(this.src)">
+    <img src="Images/n4.jpg" alt="images_4" onclick= "Open_full_image(this.src)">
+    <img src="Images/n5.jpg" alt="images_5" onclick= "Open_full_image(this.src)">
+    <img src="Images/n6.jpg" alt="images_6" onclick= "Open_full_image(this.src)">
+    <img src="Images/n7.jpg" alt="images_7" onclick= "Open_full_image(this.src)">
+    <img src="Images/n8.jpg" alt="images_8" onclick= "Open_full_image(this.src)">
+</div>
+ <!-- make another image after click it will be only one -->
+  <div class="Full_image" id ="FullImageBox">
+    <img src="Images/img1.jpg"  id="full_image">
+    <!-- we have to make function  to exit the image after click on  that cross -->
+  <span onclick= "Close_Full_image()">X</span>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
